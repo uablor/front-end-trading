@@ -1,0 +1,144 @@
+{
+  "header": {
+    "logoText": "Lucifer Trade",
+    "login": "Login",
+    "signUp": "Sign Up"
+  },
+  "language":{
+    "language": "Language",
+    "something": "Something",
+    "thame": "Thame"
+  },
+  
+    "offcanvas": {
+      "loginTitle": "Log in to your account",
+      "emailPlaceholder": "Enter email",
+      "passwordPlaceholder": "Enter password",
+      "forgotPassword": "Forgot your password?",
+      "loginButton": "Login",
+      "loading": "Loading...",
+      "orContinueWith": "or continue with",
+      "facebook": "Facebook",
+      "google": "Google"
+    },
+
+    "hero": {
+      "title": "Best-in-Class Binary Options Trading",
+      "description": "We are ready to embark on building a successful trading career on this platform.",
+      "tradeNow": "Trade Now"
+    },
+    "crypto": {
+      "tickerTitle": "Join our platform to trade leading cryptocurrencies instantly."
+    },
+    "tabs": {
+      "highestPrice": "Highest Price",
+      "highestProfit": "Highest Profit"
+    },
+    "tableHeaders": {
+      "name": "Name",
+      "lastPrice": "Last Price",
+      "change24h": "Change (24h)",
+      "chart": "Chart",
+      "trade": "Trade",
+      "tradeAction": "Trade"
+    },
+    
+    "welcome": "Welcome to BX Trade",
+    "create_account": "Create your account",
+    "username_placeholder": "Enter username",
+    "email_placeholder": "Enter email",
+    "password_placeholder": "Enter password",
+    "password2_placeholder": "Enter password again",
+    "invite_code_placeholder": "Enter invite code",
+    "terms_confirmation": "I confirm that I am 18 years old or older and accept the Privacy Policy.",
+    "success_message": "You have confirmed that you are 18+ and accept the policy.",
+    "error_message": "You must confirm that you are 18 years old or older and accept the Privacy Policy.",
+    "sign_up": "Sign up",
+    "or_continue_with": "or continue with",
+    "facebook": "Facebook",
+    "google": "Google",
+    "footer": {
+      "title": "Lucifer Trade",
+      "license_info": {
+        "licensed": "Licensed and operated by Finance LLC",
+        "registered_since": "Registered since Year 2023",
+        "address": "Address: 3rd Floor, Bank of Saint Lucia Limited, Bridge Street, Castries, Saint Lucia."
+      },
+      "help_options": {
+        "help": "Help",
+        "terms_of_use": "Terms of Use",
+        "privacy_policy": "Privacy Policy",
+        "about_us": "About Us",
+        "how_to_register": "How to Register with Lucifer Trade"
+      },
+      "dark_mode": "Dark",
+      "light_mode": "Light",
+      "risk_warning": "Risk Warning: Trading tools on this platform carry a high level of risk and may result in the loss of all your funds. Therefore, they may not be suitable for all investors...",
+      "disclaimer": "Lucifer Trade is not responsible for any losses or damages arising from the use of our services..."
+    },
+    "security": {
+      "title": "Account Verification and Security",
+      "identityVerification": "Identity Verification",
+      "identityVerificationInfo": "To ensure the security of your assets, we require identity verification. Please provide accurate information as it cannot be changed after verification.",
+      "password": "Password",
+      "changePasswordInfo": "To change your password, click the button below. 2FA must be enabled.",
+      "twoFACode": "2FA Code",
+      "twoFAInfo": "Required for withdrawals and security updates.",
+      "transactionPassword": "Transaction Password",
+      "transactionPasswordInfo": "Required for withdrawals, VIP membership registration, and secure trading.",
+      "verifyNow": "Verify Now",
+      "change": "Change"
+    },
+    "profile": {
+      "title": "My Profile",
+      "editProfilePicture": "Edit Profile Picture",
+      "email": "Email",
+      "username": "Username",
+      "verified": "Verified",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "wallet": {
+      "realAccount": "Real Account",
+      "demoAccount": "Demo Account",
+      "balance": "Balance" ,
+      "totalBalance": "Total Balance (USDT)",
+      "price": "Price",
+      "pnlToday": "Today's PnL",
+      "last30Days": "Last 30 Days",
+      "pnlLast30Days": "PnL",
+      "deposit": "Deposit",
+      "withdraw": "Withdraw",
+      "transfer": "Transfer",
+      "overview": "Overview",
+      "myAssets": "My Assets",
+      "transactionHistory": "Transaction History",
+      "assetAllocation": "Asset Allocation",
+      "last7Days": "Last 7 Days",
+      "customize": "Customize"
+    },
+    "moneyAccount": {
+      "real": "Real Account",
+      "demo": "Demo Account",
+      "balance": "Balance",
+      "totalBalance": "Total Balance (USDT)",
+      "price": "Price"
+
+},
+    "logout": {
+      "logout": "Logout",
+      "logoutInfo": "Are you sure you want to log out?",
+      "cancel": "Cancel"
+    },
+    "2fa": {
+      "title": "2FA Verification",
+      "code": "Code",
+      "change": "Change",
+      "loginButton": "Login",
+      "loading": "Loading..."
+    }
+
+    
+  
+  
+}

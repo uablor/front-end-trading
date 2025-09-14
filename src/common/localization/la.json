@@ -1,0 +1,134 @@
+{
+  "header": {
+    "logoText": "ລຸຊິເຟີ",
+    "login": "ເຂົ້າສູ່ລະບົບ",
+    "signUp": "ລົງທະບຽນ"
+  },
+  "language":{
+    "language": "ພາສາ",
+    "something": "ຫຼັງຈາກນີ້",
+    "thame": "ຮູບແບບ"
+  },
+  
+    "offcanvas": {
+      "loginTitle": "ເຂົ້າສູ່ລະບົບເຂົ້າບັນຊີຂອງທ່ານ",
+      "emailPlaceholder": "ປ້ອນອີເມລ",
+      "passwordPlaceholder": "ປ້ອນລະຫັດຜ່ານ",
+      "forgotPassword": "ລືມລະຫັດຜ່ານບໍ?",
+      "loginButton": "ເຂົ້າລະບົບ",
+      "loading": "ກຳລັງໂຫລດ...",
+      "orContinueWith": "ຫຼືດຳເນີນຕໍ່"
+    },
+    
+    "hero": {
+      "title": "ບໍລິສັດຮູບພາບ Binary",
+      "description": "ພວກເຮົາຖືກຕ້ອງທີ່ຈະເລີ່ມການພັດທະນາການຄິດໄລ່ຢູ່ຢູ່ຕົວນີ້.",
+      "tradeNow": "ຄິດໄລ່ຢູ່ຢູ່ຕົວນີ້"
+    },
+    "crypto": {
+      "tickerTitle": "ເຂົ້າຮ່ວມການຄິດໄລ່ສະກຸນທີ່ຈະຄິດໄລ່ສະກຸນດີທີ່ດີທີ່ດີ."
+    },
+    
+    "tabs": {
+      "highestPrice": "ສະຖານະທີ່ປະຫວັດ",
+      "highestProfit": "ສະຖານະທີ່ປະຫວັດທີ່ຈະການຈ່າຍ"
+    },
+    "tableHeaders": {
+      "name": "ຊື່",
+      "lastPrice": "ສະຖານະທີ່ປະຫວັດ",
+      "change24h": "ສະຖານະທີ່ປະຫວັດ 24 ຊົ່ວນ",
+      "chart": "ສະຖານະທີ່ປະຫວັດ",
+      "trade": "ຄິດໄລ່",
+      "tradeAction": "ຄິດໄລ່"
+    },
+    
+    "welcome": "ຍິນດີຕອນຮັບສູ່ BX Trade",
+    "create_account": "ສ້າງບັນຊີຂອງທ່ານ",
+    "username_placeholder": "ໃສ່ຊື່ຜູ້ໃຊ້",
+    "email_placeholder": "ໃສ່ອີເມວ",
+    "password_placeholder": "ໃສ່ລະຫັດຜ່ານ",
+    "password2_placeholder": "ໃສ່ລະຫັດຜ່ານອີກຄັ້ງ",
+    "invite_code_placeholder": "ໃສ່ລະຫັດການຮັບສະນັກ",
+    "terms_confirmation": "ຂ້ອຍຢືນຢັນວ່າຂ້ອຍອາຍຸ 18 ປີ ຫຼື ມີອາຍຸຫຼາຍກວ່າ ແລະຍອມຮັບນโยບາຍຄວາມລັບຂໍ້ມູນ",
+    "success_message": "ທ່ານໄດ້ຢືນຢັນວ່າທ່ານມີອາຍຸ 18 ປີ ແລະຍອມຮັບນິຍົມຕົວການລັບຄວາມຄວາມລັບ",
+    "error_message": "ທ່ານຕ້ອງຢືນຢັນວ່າທ່ານມີອາຍຸ 18 ປີ ແລະຍອມຮັບນโยບາຍຄວາມລັບ",
+    "sign_up": "ສົງລາຍຊື່",
+    "or_continue_with": "ຫຼື ສາຍສະຫລຸບຕໍ່ກັບ",
+    "facebook": "Facebook",
+    "google": "Google",
+    "footer": {
+      "title": "ລູຊິເຟີ ທຣາດສ",
+      "license_info": {
+        "licensed": "ສິດທິດຽວກັບການຄົບຄົບຕົວຈຸດ Finance LLC",
+        "registered_since": "ລົງທະບຽນຈາກປີ 2023",
+        "address": "ທີ່ຢູ່: ຊັ້ນ 3, ບັນດາກິນຂອງທະນາຄານສາຫຼາວງຂອງຊາວອາວະຄົບທຸລະກິດສະຫວາງດົງ"
+      },
+      "help_options": {
+        "help": "ກວດກາ",
+        "terms_of_use": "ກຳນົດການເຊືອຍເພື່ອຜົນ",
+        "privacy_policy": "ນະບຸດຄວາມລັບ",
+        "about_us": "ກ່ຽວກັບເຮົາ",
+        "how_to_register": "ວິທີການລົງທະບຽນກັບລູຊິເຟີ ທຣາດສ"
+      },
+      "dark_mode": "ມົດສີດຳ",
+      "light_mode": "ມົດສີສົດ",
+      "risk_warning": "ການເຊືອຍຫຼິກແລະເສຍໃຈ: ເຄືອງຕົວຈຸດທົບທົດທາງນີ້ກະກອງຄວາມສິນທົດໃຊ້ຄົບຫຼັກຂອງຜົນຫຼາຍ",
+      "disclaimer": "Lucifer Trade ບໍ່ມີຫຼວງມິດພາຍໃນຜົນຜົນຜົບລູຊິທຣາດ"
+    },
+    "security": {
+      "title": "ການຢືນຢັນບັນຊີ ແລະ ຄວາມປອດໄພ",
+      "identityVerification": "ການຢືນຢັນຕົວຕົນ",
+      "identityVerificationInfo": "ເພື່ອຮັບປະກັນຄວາມປອດໄພຂອງທຸລະກິດຂອງທ່ານ, ພວກເຮົາຕ້ອງການຢືນຢັນຕົວຕົນ. ກະລຸນາສະເເກີດຄວາມຖືກຕົວຂອງທ່ານເພື່ອທີ່ມັນບໍ່ສາມາດປຽບປ່ຽນໄດ້ຫຼັງຈາກການຢືນຢັນ.",
+      "password": "ລະຫັດຜ່ານ",
+      "changePasswordInfo": "ເພື່ອປ່ຽນລະຫັດຜ່ານຂອງທ່ານ, ກະລຸນາຄິກປຸ່ມທີ່ຂ່າງເຫົາ. 2FA ຕ້ອງເປີດໃຊ້ງານ.",
+      "twoFACode": "ລະຫັດ 2FA",
+      "twoFAInfo": "ຈຳເປັນເພື່ອການຖອນເງິນ ແລະ ການອັບເດດຄວາມປອດໄພ.",
+      "transactionPassword": "ລະຫັດຜ່ານທຸລະກິດ",
+      "transactionPasswordInfo": "ຈຳເປັນເພື່ອການຖອນເງິນ, ການລົງທະບຽນ VIP ແລະ ການຄ້າທີ່ປອດໄພ.",
+      "verifyNow": "ຢືນຢັນດຽວນີ້",
+      "change": "ປ່ຽນ"
+    },
+    "profile": {
+      "title": "ຂໍ້ມູນປະຫວັດຜູ້ໃຊ້",
+      "editProfilePicture": "ແກ້ໄຂຮູບປະຈຳຕົວ",
+      "email": "ອີເມວ",
+      "username": "ຊື່ຜູ້ໃຊ້",
+      "verified": "ຢືນຢັນ",
+      "yes": "ແມ່ນ",
+      "no": "ບໍ່ແມ່ນ"
+    },
+    "wallet": {
+      "totalBalance": "ຍອດລວມ (USDT)",
+      "price": "ລາຄາ",
+      "pnlToday": "PnL ວັນນີ້",
+      "last30Days": "30 ມື້ທີ່ຜ່ານມາ",
+      "pnlLast30Days": "PnL",
+      "deposit": "ຝາກເງິນ",
+      "withdraw": "ຖອນເງິນ",
+      "transfer": "ການໂອນ",
+      "overview": "ພາບລວມ",
+      "myAssets": "ທຶນສິນຂອງຂ້ອຍ",
+      "transactionHistory": "ປະຫວັດການທຳທຸລະກຳ",
+      "assetAllocation": "ການຈັດສັນສິນທີ່ມີ",
+      "last7Days": "7 ມື້ທີ່ຜ່ານມາ",
+      "customize": "ກຳນົດເອງ"
+    },
+    "logout": {
+      "logout": "ອອກຈາກລະບົບ",
+      "logoutMessage": "ທ່ານແມ່ນຕ້ອງອອກຈາກລະບົບບໍ?",
+      "cancel": "ຍົກເລີກ"
+    },
+    "moneyAccount": {
+      "real": "ບັນຊີ real",
+      "demo": "ບັນຊີ demo"
+    },
+    "2fa": {
+      "title": "ຢືນຢັນ 2FA",
+      "code": "ລະຫວ່າງ",
+      "change": "ປ່ຽນ",
+      "loginButton": "ຍືນຍັນ 2fa", 
+      "loading": "ກຳລັງໂຫລດ..."
+    }
+    
+  
+}

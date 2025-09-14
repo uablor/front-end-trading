@@ -1,0 +1,137 @@
+{
+  "header": {
+    "logoText": "ลูซิเฟอร์ เทรด",
+    "login": "เข้าสู่ระบบ",
+    "signUp": "สมัครสมาชิก"
+  },
+  "language":{
+    "language": "ภาษา",
+    "something": "บางอย่าง",
+    "thame": "ธีม"
+  },
+  "offcanvas": {
+    "loginTitle": "เข้าสู่บัญชีของคุณ",
+    "emailPlaceholder": "ป้อนอีเมล",
+    "passwordPlaceholder": "ป้อนรหัสผ่าน",
+    "forgotPassword": "ลืมรหัสผ่าน?",
+    "loginButton": "เข้าสู่ระบบ",
+    "loading": "กำลังโหลด...",
+    "orContinueWith": "หรือดำเนินการต่อด้วย"
+
+  },
+    "hero": {
+      "title": "การเทรด Binary Options ระดับโลก",
+      "description": "เราเตรียมพร้อมเพื่อสร้างเส้นทางการเทรดที่ประสบความสำเร็จบนแพลตฟอร์มนี้",
+      "tradeNow": "เริ่มเทรดเลย"
+    },
+    "crypto": {
+      "tickerTitle": "เข้าร่วมแพลตฟอร์มของเราเพื่อเทรดสกุลเงินดิจิทัลชั้นนำได้ทันที"
+    },
+ 
+    "tabs": {
+      "highestPrice": "ราคาสูงสุด",
+      "highestProfit": "กำไรสูงสุด"
+    },
+    "tableHeaders": {
+      "name": "ชื่อ",
+      "lastPrice": "ราคาสุดท้าย",
+      "change24h": "เปลี่ยนแปลง 24h",
+      "chart": "แผนภูมิ",
+      "trade": "ซื้อขาย",
+      "tradeAction": "ซื้อขาย"
+    },
+    
+    "welcome": "ยินดีต้อนรับสู่ BX Trade",
+    "create_account": "สร้างบัญชีของคุณ",
+    "username_placeholder": "กรอกชื่อผู้ใช้",
+    "email_placeholder": "กรอกอีเมล",
+    "password_placeholder": "กรอกรหัสผ่าน",
+    "password2_placeholder": "กรอกรหัสผ่านอีกครั้ง",
+    "invite_code_placeholder": "กรอกรหัสเชิญ",
+    "terms_confirmation": "ฉันยืนยันว่าฉันอายุ 18 ปีขึ้นไปและยอมรับนโยบายความเป็นส่วนตัว",
+    "success_message": "คุณได้ยืนยันว่าคุณอายุ 18 ปีขึ้นไปและยอมรับนโยบายความเป็นส่วนตัวแล้ว",
+    "error_message": "คุณต้องยืนยันว่าคุณอายุ 18 ปีขึ้นไปและยอมรับนโยบายความเป็นส่วนตัว",
+    "sign_up": "สมัครสมาชิก",
+    "or_continue_with": "หรือดำเนินการต่อด้วย",
+    "facebook": "Facebook",
+    "google": "Google",
+    "footer": {
+      "title": "Lucifer Trade",
+      "license_info": {
+        "licensed": "ได้รับใบอนุญาตและดำเนินการโดย Finance LLC",
+        "registered_since": "จดทะเบียนตั้งแต่ปี 2023",
+        "address": "ที่อยู่: ชั้น 3 ธนาคารแห่งประเทศเซนต์ลูเซีย จำกัด ถนนบริดจ์ สตรีท คาสทรีส์ เซนต์ลูเซีย"
+      },
+      "help_options": {
+        "help": "ช่วยเหลือ",
+        "terms_of_use": "ข้อกำหนดการใช้งาน",
+        "privacy_policy": "นโยบายความเป็นส่วนตัว",
+        "about_us": "เกี่ยวกับเรา",
+        "how_to_register": "วิธีการลงทะเบียนกับ Lucifer Trade"
+      },
+      "dark_mode": "โหมดมืด",
+      "light_mode": "โหมดสว่าง",
+      "risk_warning": "คำเตือนความเสี่ยง: เครื่องมือการเทรดในแพลตฟอร์มนี้มีความเสี่ยงสูงและอาจทำให้สูญเสียเงินทุนทั้งหมด ดังนั้นอาจไม่เหมาะสมสำหรับนักลงทุนทุกคน...",
+      "disclaimer": "Lucifer Trade ไม่รับผิดชอบต่อความสูญเสียหรือความเสียหายที่เกิดจากการใช้บริการของเรา..."
+    },
+
+      "security": {
+        "title": "การยืนยันบัญชีและความปลอดภัย",
+        "identityVerification": "การยืนยันตัวตน",
+        "identityVerificationInfo": "เพื่อความปลอดภัยของทรัพย์สินของคุณ เราต้องการการยืนยันตัวตน โปรดให้ข้อมูลที่ถูกต้อง เนื่องจากไม่สามารถแก้ไขได้หลังจากการยืนยัน",
+        "password": "รหัสผ่าน",
+        "changePasswordInfo": "เพื่อเปลี่ยนรหัสผ่านของคุณ กรุณาคลิกที่ปุ่มด้านล่าง ต้องเปิดใช้งาน 2FA",
+        "twoFACode": "รหัส 2FA",
+        "twoFAInfo": "จำเป็นสำหรับการถอนเงินและการอัปเดตความปลอดภัย",
+        "transactionPassword": "รหัสผ่านการทำธุรกรรม",
+        "transactionPasswordInfo": "จำเป็นสำหรับการถอนเงิน การลงทะเบียนสมาชิก VIP และการซื้อขายที่ปลอดภัย",
+        "verifyNow": "ยืนยันเดี๋ยวนี้",
+        "change": "เปลี่ยน"
+      },
+      "profile": {
+        "title": "โปรไฟล์ของฉัน",
+        "editProfilePicture": "แก้ไขรูปโปรไฟล์",
+        "email": "อีเมล",
+        "username": "ชื่อผู้ใช้",
+        "verified": "ยืนยันแล้ว",
+        "yes": "ใช่",
+        "no": "ไม่ใช่"
+      },
+      "wallet": {
+        "totalBalance": "ยอดรวม (USDT)",
+        "price": "ราคา",
+        "pnlToday": "PnL วันนี้",
+        "last30Days": "30 วันที่ผ่านมา",
+        "pnlLast30Days": "PnL",
+        "deposit": "ฝากเงิน",
+        "withdraw": "ถอนเงิน",
+        "transfer": "โอน",
+        "overview": "ภาพรวม",
+        "myAssets": "สินทรัพย์ของฉัน",
+        "transactionHistory": "ประวัติการทำธุรกรรม",
+        "assetAllocation": "การจัดสรรสินทรัพย์",
+        "last7Days": "7 วันที่ผ่านมา",
+        "customize": "กำหนดเอง"
+    },
+    "logout": {
+      "logout": "ออกจากระบบ",
+      "logoutMessage": "คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบ",
+      "cancel": "ยกเลิก"
+
+    },
+    "moneyAccount": {
+      "real": "บัญชีจริง",
+      "demo": "บัญชีเดโม",
+      "balance": "ยอดเงิน",
+      "totalBalance": "ยอดรวม (USDT)",
+      "price": "ราคา"
+    },
+    "2fa": {
+      "title": "การยืนยัน 2FA",
+      "code": "รหัส",
+      "change": "เปลี่ยน",
+      "loginButton": "เข้าสู่ระบบ",
+      "loading": "กําลังโหลด..."
+    }
+    
+}
